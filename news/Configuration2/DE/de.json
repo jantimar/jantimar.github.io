@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "locale": "de-DE",
+  "categories": [
+    {
+      "key": "news",
+      "displayName": "Nachrichten",
+      "sortOrder": 0,
+      "channels": [
+        {
+          "id": "news-9",
+          "title": "rp-online.de",
+          "feedUrl": "https://rp-online.de/feed.rss",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-10",
+          "title": "tagesspiegel.de",
+          "feedUrl": "https://www.tagesspiegel.de/contentexport/feed/home",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-2",
+          "title": "focus.de",
+          "feedUrl": "https://www.focus.de/rss",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-7",
+          "title": "sueddeutsche.de",
+          "feedUrl": "https://rss.sueddeutsche.de/rss/Topthemen",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-4",
+          "title": "zeit.de",
+          "feedUrl": "https://newsfeed.zeit.de/index",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-5",
+          "title": "faz.de",
+          "feedUrl": "https://www.faz.net/rss/aktuell",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-6",
+          "title": "tagesschau.de",
+          "feedUrl": "https://www.tagesschau.de/index~rss2.xml",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-12",
+          "title": "zdf.de",
+          "feedUrl": "https://www.zdf.de/rss/zdf/nachrichten",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-13",
+          "title": "merkur.de",
+          "feedUrl": "https://www.merkur.de/rssfeed.rdf",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-14",
+          "title": "jungefreiheit.de",
+          "feedUrl": "https://jungefreiheit.de/feed/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-15",
+          "title": "welt.de",
+          "feedUrl": "https://www.welt.de/feeds/latest.rss",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-16",
+          "title": "n-tv.de",
+          "feedUrl": "http://www.n-tv.de/rss",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-17",
+          "title": "handelsblatt.de",
+          "feedUrl": "https://feeds.cms.handelsblatt.com/schlagzeilen",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-18",
+          "title": "kn-online.de",
+          "feedUrl": "https://www.kn-online.de/arc/outboundfeeds/rss/",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-19",
+          "title": "spiegel.de",
+          "feedUrl": "https://www.spiegel.de/schlagzeilen/tops/index.rss",
+          "sortOrder": 14,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-20",
+          "title": "dw.com",
+          "feedUrl": "https://rss.dw.com/xml/rss-de-all",
+          "sortOrder": 15,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-21",
+          "title": "deutschlandfunk.de",
+          "feedUrl": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+          "sortOrder": 16,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-22",
+          "title": "bild.de",
+          "feedUrl": "https://www.bild.de/feed/alles.xml",
+          "sortOrder": 17,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-23",
+          "title": "tz.de",
+          "feedUrl": "https://www.tz.de/rssfeed.rdf",
+          "sortOrder": 18,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-24",
+          "title": "web.de",
+          "feedUrl": "http://web.de/feeds/rss/magazine/news/index.rss",
+          "sortOrder": 19,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-25",
+          "title": "augsburger-allgemeine.de",
+          "feedUrl": "https://www.augsburger-allgemeine.de/rss",
+          "sortOrder": 20,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-26",
+          "title": "fr.de",
+          "feedUrl": "https://www.fr.de/rssfeed.rdf",
+          "sortOrder": 21,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-27",
+          "title": "berliner-zeitung.de",
+          "feedUrl": "https://www.berliner-zeitung.de/feed.xml",
+          "sortOrder": 22,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-28",
+          "title": "morgenpost.de",
+          "feedUrl": "https://www.morgenpost.de/rss",
+          "sortOrder": 23,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-29",
+          "title": "haz.de",
+          "feedUrl": "https://www.haz.de/arc/outboundfeeds/rss/",
+          "sortOrder": 24,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-30",
+          "title": "lvz.de",
+          "feedUrl": "https://www.lvz.de/arc/outboundfeeds/rss/",
+          "sortOrder": 25,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-31",
+          "title": "rnd.de",
+          "feedUrl": "https://www.rnd.de/arc/outboundfeeds/rss/",
+          "sortOrder": 26,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-32",
+          "title": "hna.de",
+          "feedUrl": "https://www.hna.de/rssfeed.rdf",
+          "sortOrder": 27,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-33",
+          "title": "ruhrnachrichten.de",
+          "feedUrl": "https://www.ruhrnachrichten.de/feed/",
+          "sortOrder": 28,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-34",
+          "title": "noz.de",
+          "feedUrl": "https://www.noz.de/rss",
+          "sortOrder": 29,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-35",
+          "title": "saarbruecker-zeitung.de",
+          "feedUrl": "https://www.saarbruecker-zeitung.de/feed.rss",
+          "sortOrder": 30,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-36",
+          "title": "hessenschau.de",
+          "feedUrl": "https://www.hessenschau.de/index.rss",
+          "sortOrder": 31,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "displayName": "Interessantes",
+      "sortOrder": 1,
+      "channels": [
+        {
+          "id": "interest-19",
+          "title": "stern.de",
+          "feedUrl": "https://www.stern.de/feed/standard/all/",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-20",
+          "title": "promiflash.de",
+          "feedUrl": "https://www.promiflash.de/feed/",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-26",
+          "title": "gala.de",
+          "feedUrl": "https://www.gala.de/feed/standard-rss/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-28",
+          "title": "ok-magazin.de",
+          "feedUrl": "https://www.ok-magazin.de/rss",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-29",
+          "title": "wiwo.de",
+          "feedUrl": "https://feeds.cms.wiwo.de/rss/schlagzeilen",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-30",
+          "title": "taz.de",
+          "feedUrl": "https://taz.de/Themen-des-Tages/!p15;rss/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-31",
+          "title": "planet-wissen.de",
+          "feedUrl": "https://www.planet-wissen.de/planetwissenindex100.feed",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-33",
+          "title": "freitag.de",
+          "feedUrl": "https://www.freitag.de/@@RSS",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-34",
+          "title": "cicero.de",
+          "feedUrl": "https://www.cicero.de/rss.xml",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-36",
+          "title": "psyheu.de",
+          "feedUrl": "http://www.psyheu.de/feed",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-38",
+          "title": "wissenschaft.de",
+          "feedUrl": "https://www.wissenschaft.de/feed-wissenschaft",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-39",
+          "title": "brigitte.de",
+          "feedUrl": "https://www.brigitte.de/feed.rss",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-40",
+          "title": "gofeminin.de",
+          "feedUrl": "https://www.gofeminin.de/feed",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-41",
+          "title": "sister-mag.de",
+          "feedUrl": "https://www.sister-mag.com/rss",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-42",
+          "title": "spektrum.de",
+          "feedUrl": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
+          "sortOrder": 14,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-43",
+          "title": "scinexx.de",
+          "feedUrl": "https://www.scinexx.de/feed/",
+          "sortOrder": 15,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-44",
+          "title": "rollingstone.de",
+          "feedUrl": "https://www.rollingstone.de/feed/",
+          "sortOrder": 16,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-45",
+          "title": "musikexpress.de",
+          "feedUrl": "https://www.musikexpress.de/feed/",
+          "sortOrder": 17,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-46",
+          "title": "metal-hammer.de",
+          "feedUrl": "https://www.metal-hammer.de/feed/",
+          "sortOrder": 18,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "displayName": "Sport",
+      "sortOrder": 2,
+      "channels": [
+        {
+          "id": "sport-41",
+          "title": "sportschau.de",
+          "feedUrl": "https://www.sportschau.de//sportschauindex100~_type-rss.feed",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-42",
+          "title": "rallye-magazin.de",
+          "feedUrl": "https://www.rallye-magazin.de/feed/",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-44",
+          "title": "formel1.de",
+          "feedUrl": "https://www.formel1.de/rss/news/feed.xml",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-46",
+          "title": "90min.de",
+          "feedUrl": "https://www.90min.de/posts.rss",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-47",
+          "title": "de.motorsport.com",
+          "feedUrl": "https://de.motorsport.com/rss/all/news/",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-48",
+          "title": "liga3-online.de",
+          "feedUrl": "https://www.liga3-online.de/feed/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-49",
+          "title": "11freunde.de",
+          "feedUrl": "https://www.11freunde.de/feed",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-50",
+          "title": "deichstube.de",
+          "feedUrl": "https://www.deichstube.de/rssfeed.rdf",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-51",
+          "title": "derwesten.de/bvb",
+          "feedUrl": "https://www.derwesten.de/sport/fussball/bvb/feed",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-52",
+          "title": "liga-zwei.de",
+          "feedUrl": "https://www.liga-zwei.de/feed/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-53",
+          "title": "deb-online.de",
+          "feedUrl": "https://www.deb-online.de/feed/",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-54",
+          "title": "motorsport-magazin.com/f1",
+          "feedUrl": "https://www.motorsport-magazin.com/rss/formel1.xml",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-55",
+          "title": "kicker.de",
+          "feedUrl": "https://newsfeed.kicker.de/news/fussball",
+          "sortOrder": 12,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "displayName": "Technologie",
+      "sortOrder": 3,
+      "channels": [
+        {
+          "id": "tech-0",
+          "title": "chip.de",
+          "feedUrl": "https://www.chip.de/rss/rss_topnews.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-1",
+          "title": "computerbild.de",
+          "feedUrl": "https://www.computerbild.de/rssfeed_2261.html",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-2",
+          "title": "giga.de",
+          "feedUrl": "https://www.giga.de/feed/giga/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-3",
+          "title": "heise.de",
+          "feedUrl": "https://www.heise.de/newsticker/heise-atom.xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-4",
+          "title": "macerkopf.de",
+          "feedUrl": "https://www.macerkopf.de/feed/",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-5",
+          "title": "deutsche-startups.de",
+          "feedUrl": "https://www.deutsche-startups.de/feed/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-6",
+          "title": "computerbase.de",
+          "feedUrl": "https://www.computerbase.de/rss/news.xml",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-7",
+          "title": "golem.de",
+          "feedUrl": "https://www.golem.de/rss.php?feed=RSS2.0",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-8",
+          "title": "basicthinking.de",
+          "feedUrl": "https://www.basicthinking.de/blog/feed/",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-9",
+          "title": "mobiflip.de",
+          "feedUrl": "https://www.mobiflip.de/feed/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-10",
+          "title": "t3n.de",
+          "feedUrl": "https://t3n.de/rss.xml",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-11",
+          "title": "netzpolitik.org",
+          "feedUrl": "https://netzpolitik.org/feed/",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-12",
+          "title": "inside-digital.de",
+          "feedUrl": "https://www.inside-digital.de/feed",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-13",
+          "title": "stadt-bremerhaven.de",
+          "feedUrl": "https://stadt-bremerhaven.de/feed/",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-14",
+          "title": "winfuture.de",
+          "feedUrl": "https://winfuture.de/rss/news.xml",
+          "sortOrder": 14,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-15",
+          "title": "deskmodder.de",
+          "feedUrl": "https://www.deskmodder.de/blog/feed/",
+          "sortOrder": 15,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-16",
+          "title": "pcwelt.de",
+          "feedUrl": "https://www.pcwelt.de/feed",
+          "sortOrder": 16,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-17",
+          "title": "notebookcheck.com",
+          "feedUrl": "https://www.notebookcheck.com/News.37.100.html?type=100",
+          "sortOrder": 17,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-18",
+          "title": "apfelpage.de",
+          "feedUrl": "https://www.apfelpage.de/feed/",
+          "sortOrder": 18,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-19",
+          "title": "iphone-ticker.de",
+          "feedUrl": "https://www.iphone-ticker.de/feed/",
+          "sortOrder": 19,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-20",
+          "title": "android-user.de",
+          "feedUrl": "https://www.android-user.de/feed/",
+          "sortOrder": 20,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-21",
+          "title": "it-daily.net",
+          "feedUrl": "https://www.it-daily.net/feed",
+          "sortOrder": 21,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-22",
+          "title": "netzwelt.de",
+          "feedUrl": "https://www.netzwelt.de/feed/news_full.xml",
+          "sortOrder": 22,
+          "isEnabled": 1
+        }
+      ]
+    }
+  ]
+}

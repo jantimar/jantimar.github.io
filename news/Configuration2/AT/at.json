@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "locale": "de-AT",
+  "categories": [
+    {
+      "key": "news",
+      "displayName": "Nachrichten",
+      "sortOrder": 0,
+      "channels": [
+        {
+          "id": "news-0",
+          "title": "diepresse.at",
+          "feedUrl": "https://www.diepresse.com/rss",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-5",
+          "title": "krone.at",
+          "feedUrl": "https://api.krone.at/v1/rss/rssfeed.html",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-6",
+          "title": "kleinezeitung.at",
+          "feedUrl": "https://www.kleinezeitung.at/rss/nachrichten_stmk",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-7",
+          "title": "tt.com",
+          "feedUrl": "https://www.tt.com/rss/news.xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-8",
+          "title": "nachrichten.at",
+          "feedUrl": "https://www.nachrichten.at/storage/rss/rss/nachrichten.xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-12",
+          "title": "ots.at",
+          "feedUrl": "https://www.ots.at/rss/index",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-13",
+          "title": "salzburg24.at",
+          "feedUrl": "https://www.salzburg24.at/xml/rss",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-15",
+          "title": "salzi.at",
+          "feedUrl": "https://www.salzi.at/feed/",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-16",
+          "title": "thelocal.at",
+          "feedUrl": "https://feeds.thelocal.com/rss/at",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-17",
+          "title": "derstandard.at",
+          "feedUrl": "https://www.derstandard.at/rss",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-20",
+          "title": "meinbezirk.at",
+          "feedUrl": "https://www.meinbezirk.at/rss",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-21",
+          "title": "5min.at",
+          "feedUrl": "https://www.5min.at/feed/",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-22",
+          "title": "sn.at",
+          "feedUrl": "https://www.sn.at/xml/rss",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-23",
+          "title": "news.at",
+          "feedUrl": "https://www.news.at/rss/home",
+          "sortOrder": 13,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "displayName": "Interessantes",
+      "sortOrder": 1,
+      "channels": [
+        {
+          "id": "interest-17",
+          "title": "industriemagazin.at",
+          "feedUrl": "https://industriemagazin.at/rss.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-22",
+          "title": "watson.de",
+          "feedUrl": "https://www.watson.de/api/1.0/rss/index.xml",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-23",
+          "title": "mimikama.at",
+          "feedUrl": "https://www.mimikama.at/feed/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-27",
+          "title": "dietagespresse.com",
+          "feedUrl": "https://dietagespresse.com/feed/",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-28",
+          "title": "profil.at",
+          "feedUrl": "https://profil.podigee.io/feed/mp3",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-29",
+          "title": "falter.at",
+          "feedUrl": "https://www.falter.at/rss",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-30",
+          "title": "derstandard.at/wissenschaft",
+          "feedUrl": "https://www.derstandard.at/rss/wissenschaft",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-31",
+          "title": "derstandard.at/kultur",
+          "feedUrl": "https://www.derstandard.at/rss/kultur",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-34",
+          "title": "science.orf.at",
+          "feedUrl": "https://rss.orf.at/science.xml",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-32",
+          "title": "brigitte.de",
+          "feedUrl": "https://www.brigitte.de/feed.rss",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-33",
+          "title": "gofeminin.de",
+          "feedUrl": "https://www.gofeminin.de/feed",
+          "sortOrder": 10,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "displayName": "Sport",
+      "sortOrder": 2,
+      "channels": [
+        {
+          "id": "sport-27",
+          "title": "laola1.at",
+          "feedUrl": "https://www.laola1.at/templates/generated/1/xml/rss/newsRSS.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-30",
+          "title": "derstandard.at/sport",
+          "feedUrl": "https://www.derstandard.at/rss/sport",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-31",
+          "title": "skysportaustria.at",
+          "feedUrl": "https://www.skysportaustria.at/feed/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-34",
+          "title": "motorsport-total.com",
+          "feedUrl": "https://www.motorsport-total.com/rss/rss.xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-36",
+          "title": "formel1.de",
+          "feedUrl": "https://www.formel1.de/rss/news/feed.xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-37",
+          "title": "ballesterer.at",
+          "feedUrl": "https://ballesterer.at/feed/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-38",
+          "title": "hockey-news.info",
+          "feedUrl": "https://hockey-news.info/feed/",
+          "sortOrder": 6,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "displayName": "Technologie",
+      "sortOrder": 3,
+      "channels": [
+        {
+          "id": "tech-0",
+          "title": "chip.de",
+          "feedUrl": "https://www.chip.de/rss/rss_topnews.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-1",
+          "title": "computerbild.de",
+          "feedUrl": "https://www.computerbild.de/rssfeed_2261.html",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-2",
+          "title": "netzwelt.de",
+          "feedUrl": "https://feeds.feedburner.com/netzwelt",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-3",
+          "title": "e-recht24.de",
+          "feedUrl": "https://feeds.feedburner.com/erecht24",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-4",
+          "title": "trendingtopics.eu",
+          "feedUrl": "https://www.trendingtopics.eu/feed/",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-5",
+          "title": "brutkasten.com",
+          "feedUrl": "https://brutkasten.com/feed",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-6",
+          "title": "derstandard.at/web",
+          "feedUrl": "https://www.derstandard.at/rss/web",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-7",
+          "title": "heise.de",
+          "feedUrl": "https://www.heise.de/newsticker/heise-atom.xml",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-8",
+          "title": "golem.de",
+          "feedUrl": "https://www.golem.de/rss.php?feed=RSS2.0",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-9",
+          "title": "computerbase.de",
+          "feedUrl": "https://www.computerbase.de/rss/news.xml",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-10",
+          "title": "basicthinking.de",
+          "feedUrl": "https://www.basicthinking.de/blog/feed/",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-11",
+          "title": "it-daily.net",
+          "feedUrl": "https://www.it-daily.net/feed",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-12",
+          "title": "cert.at",
+          "feedUrl": "https://www.cert.at/cert-at.de.daily.rss_2.0.xml",
+          "sortOrder": 12,
+          "isEnabled": 1
+        }
+      ]
+    }
+  ]
+}

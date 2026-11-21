@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl-PL",
+  "categories": [
+    {
+      "key": "news",
+      "displayName": "Wiadomosci",
+      "sortOrder": 0,
+      "channels": [
+        {
+          "id": "news-3",
+          "title": "wp.pl",
+          "feedUrl": "https://wiadomosci.wp.pl/rss.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-5",
+          "title": "interia.pl",
+          "feedUrl": "https://wydarzenia.interia.pl/feed",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-1",
+          "title": "wyborcza.pl",
+          "feedUrl": "http://serwisy.gazeta.pl/pub/rss/najnowsze_wyborcza.xml",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-6",
+          "title": "wiadomosci.pl",
+          "feedUrl": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-13",
+          "title": "dziennik.pl",
+          "feedUrl": "http://rss.dziennik.pl/Dziennik-PL",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-9",
+          "title": "newsweek.pl",
+          "feedUrl": "https://www.newsweek.pl/rss.xml",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-11",
+          "title": "wpolityce.pl",
+          "feedUrl": "https://feeds.feedburner.com/wPolitycepl",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-2",
+          "title": "natemat.pl",
+          "feedUrl": "https://natemat.pl/rss/wszystkie",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-12",
+          "title": "gazetawroclawska.pl",
+          "feedUrl": "http://www.gazetawroclawska.pl/rss/gazetawroclawska.xml",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-16",
+          "title": "gazetakrakowska.pl",
+          "feedUrl": "https://gazetakrakowska.pl/rss/gazetakrakowska.xml",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-18",
+          "title": "dzienniklodzki.pl",
+          "feedUrl": "https://dzienniklodzki.pl/rss/dzienniklodzki.xml",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-7",
+          "title": "nowiny24.pl",
+          "feedUrl": "http://www.nowiny24.pl/rss/nowiny.xml",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-14",
+          "title": "expressilustrowany.pl",
+          "feedUrl": "https://expressilustrowany.pl/rss/expressilustrowany.xml",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-15",
+          "title": "poranny.pl",
+          "feedUrl": "https://poranny.pl/rss/kurierporanny.xml",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-17",
+          "title": "gazetalubuska.pl",
+          "feedUrl": "https://gazetalubuska.pl/rss/gazetalubuska.xml",
+          "sortOrder": 14,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-20",
+          "title": "onet.pl",
+          "feedUrl": "https://wiadomosci.onet.pl/.feed",
+          "sortOrder": 15,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-21",
+          "title": "rmf24.pl",
+          "feedUrl": "https://www.rmf24.pl/fakty/feed",
+          "sortOrder": 16,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-22",
+          "title": "polsatnews.pl",
+          "feedUrl": "https://www.polsatnews.pl/rss/wszystkie.xml",
+          "sortOrder": 17,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-23",
+          "title": "o2.pl",
+          "feedUrl": "https://www.o2.pl/rss.xml",
+          "sortOrder": 18,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-24",
+          "title": "i.pl",
+          "feedUrl": "https://i.pl/rss",
+          "sortOrder": 19,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-25",
+          "title": "niezalezna.pl",
+          "feedUrl": "https://niezalezna.pl/feed",
+          "sortOrder": 20,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-26",
+          "title": "oko.press",
+          "feedUrl": "https://oko.press/feed",
+          "sortOrder": 21,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "displayName": "Ciekawostki",
+      "sortOrder": 1,
+      "channels": [
+        {
+          "id": "interest-25",
+          "title": "fakt.pl",
+          "feedUrl": "https://www.fakt.pl/rss",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-54",
+          "title": "pudelek.pl",
+          "feedUrl": "https://www.pudelek.pl/rss.xml",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-53",
+          "title": "pomponik.pl",
+          "feedUrl": "https://www.pomponik.pl/feed",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-36",
+          "title": "gazetaprawna.pl",
+          "feedUrl": "http://rss.gazetaprawna.pl/GazetaPrawna",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-27",
+          "title": "money.pl",
+          "feedUrl": "https://www.money.pl/rss/rss.xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-32",
+          "title": "forbes.pl",
+          "feedUrl": "https://www.forbes.pl/rss.xml",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-21",
+          "title": "wirtualnemedia.pl",
+          "feedUrl": "https://www.wirtualnemedia.pl/rss/aktualnosci",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-26",
+          "title": "wykop.pl",
+          "feedUrl": "https://wykop.pl/rss",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-29",
+          "title": "komputerswiat.pl",
+          "feedUrl": "https://www.komputerswiat.pl/.feed",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-20",
+          "title": "dziennikzachodni.pl",
+          "feedUrl": "https://dziennikzachodni.pl/rss/dziennikzachodni.xml",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-23",
+          "title": "gloswielkopolski.pl",
+          "feedUrl": "https://gloswielkopolski.pl/rss/gloswielkopolski.xml",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-30",
+          "title": "pomorska.pl",
+          "feedUrl": "http://www.pomorska.pl/rss/gazetapomorska.xml",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-55",
+          "title": "podroze.onet.pl",
+          "feedUrl": "https://podroze.onet.pl/.feed",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-56",
+          "title": "kobieta.onet.pl",
+          "feedUrl": "https://kobieta.onet.pl/.feed",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-57",
+          "title": "medonet.pl",
+          "feedUrl": "https://www.medonet.pl/.feed",
+          "sortOrder": 14,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-58",
+          "title": "mamadu.pl",
+          "feedUrl": "https://mamadu.pl/rss/wszystkie",
+          "sortOrder": 15,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-59",
+          "title": "edziecko.pl",
+          "feedUrl": "https://www.edziecko.pl/pub/rss/edziecko.xml",
+          "sortOrder": 16,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-60",
+          "title": "plejada.pl",
+          "feedUrl": "https://plejada.pl/.feed",
+          "sortOrder": 17,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-61",
+          "title": "plotek.pl",
+          "feedUrl": "https://www.plotek.pl/pub/rss/plotek.xml",
+          "sortOrder": 18,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-62",
+          "title": "bankier.pl",
+          "feedUrl": "https://www.bankier.pl/rss/wiadomosci.xml",
+          "sortOrder": 19,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "displayName": "Sport",
+      "sortOrder": 2,
+      "channels": [
+        {
+          "id": "sport-44",
+          "title": "sportowefakty.wp.pl",
+          "feedUrl": "https://sportowefakty.wp.pl/rss.xml",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-42",
+          "title": "sport.interia.pl",
+          "feedUrl": "https://sport.interia.pl/feed",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-39",
+          "title": "przegladsportowy.pl",
+          "feedUrl": "https://www.przegladsportowy.pl/.feed",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-38",
+          "title": "sport.pl",
+          "feedUrl": "https://rss.gazeta.pl/pub/rss/sport.xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-40",
+          "title": "meczyki.pl",
+          "feedUrl": "https://www.meczyki.pl/newsy/rss.xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-41",
+          "title": "weszlo.com",
+          "feedUrl": "https://weszlo.com/feed/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-45",
+          "title": "polsatsport.pl",
+          "feedUrl": "https://www.polsatsport.pl/rss/wszystkie.xml",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-46",
+          "title": "rmf24.pl/sport",
+          "feedUrl": "https://www.rmf24.pl/sport/feed",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-47",
+          "title": "pilkanozna.pl",
+          "feedUrl": "https://pilkanozna.pl/feed/",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-48",
+          "title": "transfery.info",
+          "feedUrl": "https://transfery.info/rss",
+          "sortOrder": 9,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "displayName": "Technologie",
+      "sortOrder": 3,
+      "channels": [
+        {
+          "id": "tech-57",
+          "title": "dobreprogramy.pl",
+          "feedUrl": "https://www.dobreprogramy.pl/rss/aktualnosci",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-58",
+          "title": "chip.pl",
+          "feedUrl": "https://www.chip.pl/feed/",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-50",
+          "title": "spidersweb.pl",
+          "feedUrl": "https://spidersweb.pl/api/post/feed/feed-gn",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-51",
+          "title": "antyweb.pl",
+          "feedUrl": "https://antyweb.pl/feed",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-52",
+          "title": "benchmark.pl",
+          "feedUrl": "https://www.benchmark.pl/rss/aktualnosci.xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-53",
+          "title": "telepolis.pl",
+          "feedUrl": "https://www.telepolis.pl/rss",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-54",
+          "title": "android.com.pl",
+          "feedUrl": "https://android.com.pl/feed/",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-55",
+          "title": "geekweek.interia.pl",
+          "feedUrl": "https://geekweek.interia.pl/feed",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-56",
+          "title": "gry-online.pl",
+          "feedUrl": "https://www.gry-online.pl/rss/news.xml",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-59",
+          "title": "ithardware.pl",
+          "feedUrl": "https://ithardware.pl/feed",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-60",
+          "title": "instalki.pl",
+          "feedUrl": "https://www.instalki.pl/feed/",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-61",
+          "title": "tabletowo.pl",
+          "feedUrl": "https://www.tabletowo.pl/feed/",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-62",
+          "title": "purepc.pl",
+          "feedUrl": "https://www.purepc.pl/rss_all.xml",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-63",
+          "title": "niebezpiecznik.pl",
+          "feedUrl": "https://niebezpiecznik.pl/feed/",
+          "sortOrder": 13,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-64",
+          "title": "sekurak.pl",
+          "feedUrl": "https://sekurak.pl/feed/",
+          "sortOrder": 14,
+          "isEnabled": 1
+        }
+      ]
+    }
+  ]
+}
