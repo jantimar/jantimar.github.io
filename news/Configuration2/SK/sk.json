@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "locale": "sk-SK",
+  "categories": [
+    {
+      "key": "news",
+      "displayName": "Spravy",
+      "sortOrder": 0,
+      "channels": [
+        {
+          "id": "news-2",
+          "title": "aktuality.sk",
+          "feedUrl": "https://www.aktuality.sk/rss/spravy/",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-3",
+          "title": "pravda.sk",
+          "feedUrl": "https://spravy.pravda.sk/rss/xml",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-4",
+          "title": "dennikn.sk",
+          "feedUrl": "https://dennikn.sk/feed/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-12",
+          "title": "topky.sk",
+          "feedUrl": "https://www.topky.sk/rss/8/TOPKY",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-5",
+          "title": "hnonline.sk",
+          "feedUrl": "https://hnonline.sk/feed",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-6",
+          "title": "standard.sk",
+          "feedUrl": "https://standard.sk/feed",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-7",
+          "title": "postoj.sk",
+          "feedUrl": "https://www.postoj.sk/rss",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-13",
+          "title": "spravy.stvr.sk",
+          "feedUrl": "https://spravy.stvr.sk/feed/",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-14",
+          "title": "ta3.com",
+          "feedUrl": "https://www.ta3.com/rss/top-spravy",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-8",
+          "title": "startitup.sk",
+          "feedUrl": "https://www.startitup.sk/feed/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-10",
+          "title": "openiazoch.sk",
+          "feedUrl": "https://openiazoch.zoznam.sk/feed/",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-15",
+          "title": "24hod.sk",
+          "feedUrl": "https://www.24hod.sk/rss/24hod.xml",
+          "sortOrder": 11,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-16",
+          "title": "sme.sk",
+          "feedUrl": "https://www.sme.sk/rss",
+          "sortOrder": 12,
+          "isEnabled": 1
+        },
+        {
+          "id": "news-17",
+          "title": "teraz.sk",
+          "feedUrl": "https://www.teraz.sk/rss/vsetky-spravy.rss",
+          "sortOrder": 13,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "displayName": "Technologie",
+      "sortOrder": 1,
+      "channels": [
+        {
+          "id": "tech-16",
+          "title": "touchit.sk",
+          "feedUrl": "https://touchit.sk/feed/",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-17",
+          "title": "fontech.startitup.sk",
+          "feedUrl": "https://fontech.startitup.sk/feed/rss2/",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-19",
+          "title": "androidportal.sk",
+          "feedUrl": "https://androidportal.sk/feed/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-20",
+          "title": "nextech.sk",
+          "feedUrl": "https://www.nextech.sk/site/rssfeed/type/Magazin/page/1",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-21",
+          "title": "techbox.sk",
+          "feedUrl": "https://www.techbox.sk/feed",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-22",
+          "title": "vosveteit.sk",
+          "feedUrl": "https://vosveteit.zoznam.sk/feed/",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-23",
+          "title": "autoviny.sk",
+          "feedUrl": "https://www.autoviny.sk/feed",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-24",
+          "title": "zive.sk",
+          "feedUrl": "https://zive.aktuality.sk/rss/najnovsie/",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "tech-25",
+          "title": "mojandroid.sk",
+          "feedUrl": "https://www.mojandroid.sk/feed/",
+          "sortOrder": 8,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "displayName": "Zaujimavosti",
+      "sortOrder": 2,
+      "channels": [
+        {
+          "id": "interest-0",
+          "title": "refresher.sk",
+          "feedUrl": "https://refresher.sk/rss",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-1",
+          "title": "dobrenoviny.sk",
+          "feedUrl": "https://www.dobrenoviny.sk/rss",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-2",
+          "title": "interez.sk",
+          "feedUrl": "https://www.interez.sk/feed/",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-3",
+          "title": "noizz.aktuality.sk",
+          "feedUrl": "https://noizz.aktuality.sk/rss/",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-4",
+          "title": "zena.pravda.sk",
+          "feedUrl": "https://zena.pravda.sk/rss/xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-5",
+          "title": "auto.pravda.sk",
+          "feedUrl": "https://auto.pravda.sk/rss/xml",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-6",
+          "title": "najmama.sk",
+          "feedUrl": "https://najmama.aktuality.sk/rss/",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-7",
+          "title": "diva.sk",
+          "feedUrl": "https://diva.aktuality.sk/rss/",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-8",
+          "title": "mediaklik.sk",
+          "feedUrl": "https://www.mediaklik.sk/rss/xml/",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-9",
+          "title": "mojdom.sk",
+          "feedUrl": "https://mojdom.zoznam.sk/export-mojdom/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-10",
+          "title": "cestovanie.pravda.sk",
+          "feedUrl": "https://cestovanie.pravda.sk/rss/xml",
+          "sortOrder": 10,
+          "isEnabled": 1
+        },
+        {
+          "id": "interest-11",
+          "title": "kultura.pravda.sk",
+          "feedUrl": "https://kultura.pravda.sk/rss/xml",
+          "sortOrder": 11,
+          "isEnabled": 1
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "displayName": "Sport",
+      "sortOrder": 3,
+      "channels": [
+        {
+          "id": "sport-0",
+          "title": "sport.sk",
+          "feedUrl": "https://sport.aktuality.sk/rss",
+          "sortOrder": 0,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-1",
+          "title": "sportnet.sme.sk",
+          "feedUrl": "https://sportnet.sme.sk/rss/",
+          "sortOrder": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-2",
+          "title": "sportweb.pravda.sk",
+          "feedUrl": "https://sportweb.pravda.sk/rss/xml",
+          "sortOrder": 2,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-3",
+          "title": "sportweb.pravda.sk/futbal",
+          "feedUrl": "https://sportweb.pravda.sk/futbal/rss/xml",
+          "sortOrder": 3,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-4",
+          "title": "sportweb.pravda.sk/hokej",
+          "feedUrl": "https://sportweb.pravda.sk/hokej/rss/xml",
+          "sortOrder": 4,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-5",
+          "title": "sportweb.pravda.sk/tenis",
+          "feedUrl": "https://sportweb.pravda.sk/tenis/rss/xml",
+          "sortOrder": 5,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-6",
+          "title": "sportweb.pravda.sk/ostatne-sporty",
+          "feedUrl": "https://sportweb.pravda.sk/ostatne-sporty/rss/xml",
+          "sortOrder": 6,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-7",
+          "title": "cyklonews.sk",
+          "feedUrl": "https://www.cyklonews.sk/feed/",
+          "sortOrder": 7,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-8",
+          "title": "biker.sk",
+          "feedUrl": "https://www.biker.sk/feed/",
+          "sortOrder": 8,
+          "isEnabled": 1
+        },
+        {
+          "id": "sport-9",
+          "title": "beh.sk",
+          "feedUrl": "https://beh.sk/feed/",
+          "sortOrder": 9,
+          "isEnabled": 1
+        }
+      ]
+    }
+  ]
+}
